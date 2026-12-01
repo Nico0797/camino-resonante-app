@@ -1,6 +1,6 @@
 /* Service worker de Camino Resonante: cache del shell de la aplicación.
    Los datos NO se guardan aquí, sino en IndexedDB (ver src/data/db.ts). */
-const CACHE = 'camino-resonante-shell-v10';
+const CACHE = 'camino-resonante-shell-v11';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 
 async function precache() {
