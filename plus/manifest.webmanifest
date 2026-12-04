@@ -1,0 +1,17 @@
+{
+  "name": "Camino Resonante",
+  "short_name": "Camino",
+  "description": "Pedidos, producción, inventario y finanzas de yogur griego artesanal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f1e8",
+  "theme_color": "#f7f1e8",
+  "lang": "es-CO",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }],
+  "shortcuts": [
+    { "name": "Nuevo pedido", "url": "./#/pedidos?nuevo=1" },
+    { "name": "Ruta de hoy", "url": "./#/ruta" }
+  ]
+}
